@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" role="img" aria-label="Ajolote rosado con lentes y un libro abierto">
+<g stroke="#563c51" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#ed9bb0" d="M205 216q46 4 65-32 15 29-5 48-19 19-54 12z"/>
+<path fill="#F498AE" d="M109 189q-22 28-14 61 7 17 61 17 57 0 68-16 4-39-18-64z"/>
+<g fill="#f77f9c"><path d="M78 141Q43 151 21 132q17-16 39-8Q26 109 19 82q31 0 51 24Q48 72 54 49q31 16 42 55z"/><path d="M242 141q35 10 57-9-17-16-39-8 34-15 41-42-31 0-51 24 22-34 16-57-31 16-42 55z"/></g>
+<path fill="#F498AE" d="M71 130c0-47 38-79 87-79s89 27 93 79c5 49-30 75-90 76-60 1-94-29-90-76z"/>
+<path fill="#ffc0cb" stroke="none" d="M85 157q70 31 151-1-12 39-76 40-51 0-75-39z"/>
+<g fill="#de738c" stroke="none"><ellipse cx="100" cy="157" rx="12" ry="5"/><ellipse cx="220" cy="157" rx="12" ry="5"/></g>
+<g class="specs" fill="#ffe1dc" fill-opacity=".42" stroke="#193f51" stroke-width="6"><circle cx="124" cy="129" r="24"/><circle cx="195" cy="129" r="24"/><path fill="none" d="M149 126q11-8 21 0m-71 0-17-6m137 6 17-6"/></g>
+<g fill="#393442" stroke="none"><ellipse cx="126" cy="131" rx="5" ry="7"/><ellipse cx="193" cy="131" rx="5" ry="7"/></g><path fill="none" d="M150 156q10 10 20-1"/>
+<g class="cap"><path fill="#073950" d="M109 66l4-22 72-7 7 25q-45-7-83 4z"/><path fill="#0a5768" d="M83 42l60-33 68 14-58 32z"/><path stroke="#e4ae47" d="M152 33l43-2 4 25m-3 5 3-8 5 8"/></g>
+<path fill="#056f7b" d="M86 199q37-3 73 19 37-22 75-26l-5 54q-35 6-70 24-34-20-70-23z"/>
+<path fill="#ffedcb" d="M93 194q35 0 66 22 30-24 66-29v49q-34 6-66 28-32-21-66-24z"/><path stroke="#c5a27c" fill="none" d="M159 216v48m-53-56q20 3 37 15m35-2q17-13 34-16"/>
+<g fill="#F498AE"><ellipse cx="92" cy="221" rx="13" ry="10" transform="rotate(20 92 221)"/><ellipse cx="228" cy="215" rx="13" ry="10" transform="rotate(-22 228 215)"/></g></g></svg>
